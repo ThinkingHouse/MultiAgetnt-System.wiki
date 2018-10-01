@@ -35,6 +35,6 @@
 ![](https://github.com/ThinkingHouse/MultiAgetnt-System/blob/master/img/sensors_1.png)
 ## Вычислители
 ## Схема (макетная)
-https://github.com/ThinkingHouse/MultiAgetnt-System/blob/master/img/schem.png
+![](https://github.com/ThinkingHouse/MultiAgetnt-System/blob/master/img/schem.png)
 # Software
 ## Беспроводная самоорганизующаяся сенсорная сеть
